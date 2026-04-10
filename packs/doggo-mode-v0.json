@@ -1,0 +1,42 @@
+{
+  "id": "doggo-mode-v0",
+  "name": "Doggo Mode v0",
+  "emoji": "🐶",
+  "description": "Much compute. Very process. Wow.",
+  "tags": [
+    "fun",
+    "meme",
+    "animals",
+    "internet",
+    "silly"
+  ],
+  "cardImage": "/cards/doggo-mode.png",
+  "accentColor": "#D4821A",
+  "verbs": [
+    "Snoot-booping",
+    "Zoomies-calculating",
+    "Henlo-friending",
+    "Floof-sorting",
+    "Doing-a-heckin-think",
+    "Big-blem-executing",
+    "Boop-resolving",
+    "Good-boi-checking",
+    "Treat-fetching",
+    "Long-water-shoobing",
+    "Woofer-wrangling",
+    "Chonk-allocating",
+    "Thicc-processing",
+    "Borking-at-bugs",
+    "Scritches-requesting",
+    "Floofer-noofering",
+    "Bamboozle-detecting",
+    "Awoo-emitting",
+    "H*ck-handling",
+    "Doing-me-a-frighten",
+    "Biiiiig-stretching",
+    "Ruin-diet-ing",
+    "You-are-doin-me-a-concern-ing",
+    "Wrinkler-wrangling",
+    "Lotsa-pats-ing"
+  ]
+}
